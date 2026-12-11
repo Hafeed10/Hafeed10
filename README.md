@@ -1,99 +1,96 @@
-<!-- Profile README for Hafeed10 -->
+<!-- Profile README for Hafeed10: terminal style -->
 
-<p align="center">
-  <a href="https://github.com/Hafeed10">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=8A2BE2&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammed+Hafeed+P;Full-Stack+Developer+%7C+Python+%2B+JavaScript;Django+%7C+React+%7C+PostgreSQL;Clean+Code.+Fast+APIs.+Modern+UI." alt="Hi, I'm Muhammed Hafeed P, Full-Stack Developer" />
-  </a>
-</p>
+<div align="center">
 
-<h3 align="center">🚀 Full-Stack Developer from India 🇮🇳</h3>
+<a href="https://github.com/Hafeed10">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=39D353&center=true&vCenter=true&width=800&lines=%3E+Hi+%F0%9F%91%8B%2C+I'm+Muhammed+Hafeed+P;%3E+Full+Stack+Developer+%7C+Python+%2B+JavaScript;%3E+Django+%7C+React+%7C+PostgreSQL;%3E+Clean+Code.+Fast+APIs.+Modern+UI" alt="Hi, I'm Muhammed Hafeed P, Full Stack Developer" />
+</a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Hafeed10&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
-  <a href="https://github.com/Hafeed10?tab=followers"><img src="https://img.shields.io/github/followers/Hafeed10?label=Followers&style=flat&color=5b9bd5" alt="GitHub followers" /></a>
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack-8A2BE2" alt="Focus: Full Stack" />
-</p>
+### 🚀 Full-Stack Developer from India 🇮🇳
 
----
+<img src="https://komarev.com/ghpvc/?username=Hafeed10&label=Profile%20Views&color=39D353&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/badge/Focus-Fullstack-1f6feb?style=for-the-badge" alt="Focus: Full Stack" />
+<img src="https://img.shields.io/badge/Code-Python%20%7C%20JavaScript%20%7C%20Django%20%7C%20React-0d1117?style=for-the-badge" alt="Python, JavaScript, Django, React" />
 
-## 👨‍💻 About Me
-
-- 🔭 Building **Django + React** applications with REST APIs and clean, responsive UIs
-- 🌱 Exploring **Next.js, cloud deployments, and CI/CD**
-- 🧩 Interested in **API design, authentication, database optimization, and performance**
-- ⚡ I love creating pixel-perfect interfaces with **Tailwind CSS + Vite**
-- 🛠️ Focused on **clean, maintainable, and scalable code**
+</div>
 
 ---
 
-## 🧰 Tech Stack
+## 👨‍💻 `whoami`
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py,js,c,cpp,html,css" alt="Python, JavaScript, C, C++, HTML, CSS" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,sass,jquery" alt="React, Vite, Tailwind CSS, Bootstrap, Sass, jQuery" />
-
-**Backend and Database**
-
-<img src="https://skillicons.dev/icons?i=django,postgres,sqlite" alt="Django, PostgreSQL, SQLite" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vercel" alt="Git, GitHub, GitLab, Postman, Vercel" />
+```yaml
+name: Muhammed Hafeed P
+role: Full-Stack Developer
+building: Django + React apps with REST APIs and clean, responsive UIs
+exploring: [Next.js, cloud deployments, CI/CD]
+interests: [API design, authentication, database optimization, performance]
+loves: Pixel-perfect interfaces with Tailwind CSS + Vite
+focus: Clean, maintainable, scalable code
+```
 
 ---
 
-## 🚀 Featured Projects
+## 🧰 `tech --stack`
 
-| Project | What it includes | Stack |
-|---|---|---|
-| **Django REST API Boilerplate** | JWT authentication, pagination, filtering, permissions | Django, DRF |
-| **React + Vite + Tailwind Starter** | Reusable components, responsive layout, dark mode | React, Vite, Tailwind |
-| **DRF + React Media Uploads** | File and image uploads with previews and validation | DRF, React |
-
-👉 [Browse all my repositories](https://github.com/Hafeed10?tab=repositories)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,py,c,cpp,bootstrap,django,git,github,gitlab,jquery,postgres,sass,sqlite,postman,tailwind,vercel,vite&perline=10" alt="JavaScript, React, HTML, CSS, Python, C, C++, Bootstrap, Django, Git, GitHub, GitLab, jQuery, PostgreSQL, Sass, SQLite, Postman, Tailwind, Vercel, Vite" />
+</div>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 `git stats`
 
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repository" />
-</p>
+<div align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages" />
+</div>
 
----
+## 📈 `git log --activity`
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hafeed10/Hafeed10/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Hafeed10/Hafeed10/output/github-snake.svg" alt="Contribution snake animation" />
-  </picture>
-</p>
+<div align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contribution activity" />
+</div>
 
 ---
 
-## 🤝 Connect With Me
+## 🚀 `ls projects/`
 
-<p align="center">
-  <a href="https://github.com/Hafeed10"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" alt="GitHub" /></a>
-  <!-- Replace your-id, then remove the comment markers
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🔐 Django REST API Boilerplate</h3>
+      <p>JWT authentication, pagination, filtering, permissions, and production-ready API patterns.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚛️ React + Vite + Tailwind Starter</h3>
+      <p>A modern responsive frontend starter with reusable components and dark mode.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🖼️ DRF + React Media Uploads</h3>
+      <p>File and image upload handling with previews, validation, and API integration.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🐍 `./snake.sh`
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Hafeed10/Hafeed10/output/github-snake-dark.svg" alt="Contribution snake animation" />
+</div>
+
+---
+
+## 🤝 `connect`
+
+<div align="center">
+  <!-- Replace each your-id with your real ID -->
   <a href="https://linkedin.com/in/your-id"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://instagram.com/your-id"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge" alt="Instagram" /></a>
   <a href="https://t.me/your-id"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge" alt="Telegram" /></a>
   <a href="https://discordapp.com/users/your-id"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white&style=for-the-badge" alt="Discord" /></a>
-  -->
-</p>
 
----
-
-<p align="center"><i>⭐ If you like my work, consider starring one of my repositories!</i></p>
+  <br /><br />
+  <i>⭐ If you like my work, consider starring one of my repositories!</i>
+</div>
